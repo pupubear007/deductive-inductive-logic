@@ -5,7 +5,7 @@
 **Hsuan Fu Wang**, Department of Plant Pathology, University of Minnesota ·
 [wan00965@umn.edu](mailto:wan00965@umn.edu)
 
-**Paper:** [`paper.pdf`](paper.pdf) (submission version, October 2026) ·
+**Paper:** [`paper.pdf`](paper.pdf) (unpublished manuscript, October 2026) ·
 **Lean formalization:** [`lean/`](lean/) · **Submission package:** [`submission/`](submission/)
 
 > We give a diagrammatic representation of deductive and inductive reasoning: deduction is a certain
@@ -33,7 +33,6 @@
 | [`lean/`](lean/) | Lean 4 formalization of every theorem (package `WangLogic`) |
 | [`submission/`](submission/) | arXiv source bundle, arXiv metadata, pre-submission checklist |
 | [`archive/`](archive/) | Earlier versions: the February 2025 manuscripts with the list of changes, version 1 (without the plant-pathology application) and version 2 (before the revision pass) |
-| [`ROADMAP.md`](ROADMAP.md) | Research roadmap: foundation, forecasting, dispersal |
 
 ## Building
 
@@ -139,6 +138,14 @@ states Theorem 5.4 for independent checking with
 [`lean/formalization.yaml`](lean/formalization.yaml) describes the project in the
 [formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) format.
 
+## Use of artificial-intelligence tools
+
+An AI assistant (Claude Code, Anthropic) wrote and repaired the Lean proofs and drafted the LaTeX
+text of this paper under the author's direction, starting from the author's February 2025
+manuscripts in [`archive/`](archive/). The framework, the choice of results and applications, the
+acceptance of every statement and the responsibility for the content are the author's. Every proof
+is checked by the Lean kernel, and CI rebuilds the formalization on every push.
+
 ## Citation
 
 ```bibtex
@@ -146,7 +153,7 @@ states Theorem 5.4 for independent checking with
   author = {Hsuan Fu Wang},
   title  = {Deduction and Induction in One Diagram: A Machine-Checked Semantics with
             Applications to Quantum Information and Plant Disease Diagnosis},
-  note   = {Submitted. Lean formalization at
+  note   = {Unpublished manuscript. Lean formalization at
             \url{https://github.com/pupubear007/deductive-inductive-logic}},
   year   = {2026}
 }
