@@ -144,6 +144,14 @@ states Theorem 5.4 for independent checking with
 [`lean/formalization.yaml`](lean/formalization.yaml) describes the project in the
 [formalization.yaml](https://github.com/mathlib-initiative/formalization.yaml) format.
 
+## Use of artificial-intelligence tools
+
+An AI assistant (Claude Code, Anthropic) wrote and repaired the Lean proofs and drafted the LaTeX
+text of this paper under the author's direction, starting from the author's February 2025
+manuscripts in [`archive/`](archive/). The framework, the choice of results and applications, the
+acceptance of every statement and the responsibility for the content are the author's. Every proof
+is checked by the Lean kernel, and CI rebuilds the formalization on every push.
+
 ## Citation
 
 ```bibtex
