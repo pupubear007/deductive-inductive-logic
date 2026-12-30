@@ -1,7 +1,7 @@
 # Version 1: without the plant-pathology application
 
 *A Philosophical-Mathematical Representation of Deductive and Inductive Logic: A Diagrammatic and
-Formal Analysis*, submission version of October 2026 (17 pages). Sections 1–7 cover the
+Formal Analysis*, version of October 2026 (17 pages). Sections 1–7 cover the
 framework, its extensions and the quantum information model. It does not contain Section 8 (plant
 disease diagnosis and forecasting), which the current paper in [`../../paper.pdf`](../../paper.pdf)
 adds.

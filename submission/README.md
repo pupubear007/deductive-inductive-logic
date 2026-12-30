@@ -56,7 +56,7 @@ cp paper.pdf ../paper.pdf
 - [x] Licences: Apache-2.0 for the Lean code, CC BY 4.0 for the paper.
 - [x] CI builds the Lean project, checks axioms and `sorry`, and builds the PDF on every push.
 - [ ] **Archive a release on Zenodo.** Sign in at zenodo.org with GitHub, enable this repository
-      under *GitHub* settings, then create a GitHub release (e.g. tag `v1.0-submitted`). Zenodo
+      under *GitHub* settings, then create a GitHub release (e.g. tag `v1.0`). Zenodo
       mints a DOI from `CITATION.cff`. Add the DOI to the Code availability statement in
       `paper/sections/08-discussion.tex` and rebuild.
 - [ ] **Check the AI-use statement** in "Statements and declarations" against your venue's policy.

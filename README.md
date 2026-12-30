@@ -5,7 +5,7 @@
 **Hsuan Fu Wang**, Department of Plant Pathology, University of Minnesota ·
 [wan00965@umn.edu](mailto:wan00965@umn.edu)
 
-**Paper:** [`paper.pdf`](paper.pdf) (submission version, October 2026) ·
+**Paper:** [`paper.pdf`](paper.pdf) (unpublished manuscript, October 2026) ·
 **Lean formalization:** [`lean/`](lean/) · **Submission package:** [`submission/`](submission/)
 
 > We give a diagrammatic representation of deductive and inductive reasoning in which deduction is a
@@ -151,7 +151,7 @@ states Theorem 5.4 for independent checking with
   author = {Hsuan Fu Wang},
   title  = {Deduction and Induction in One Diagram: A Machine-Checked Semantics with
             Applications to Quantum Information and Plant Disease Diagnosis},
-  note   = {Submitted. Lean formalization at
+  note   = {Unpublished manuscript. Lean formalization at
             \url{https://github.com/pupubear007/deductive-inductive-logic}},
   year   = {2026}
 }

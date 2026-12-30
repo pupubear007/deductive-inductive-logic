@@ -23,11 +23,10 @@ abstract: >-
   confirmation, defeasible inference, ordered levels, and a quantum information
   model. Every theorem of the paper is machine-checked.
 preferred-citation:
-  type: article
+  type: unpublished
   title: "Deduction and Induction in One Diagram: A Machine-Checked Semantics with Applications to Quantum Information and Plant Disease Diagnosis"
   authors:
     - family-names: Wang
       given-names: Hsuan Fu
       affiliation: "Department of Plant Pathology, University of Minnesota"
   year: 2026
-  status: submitted
